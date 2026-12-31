@@ -2,7 +2,7 @@
 
 ## Escopo
 
-Este repositório é o site publicado em https://manoelvictord.github.io/hidratação-que-chama/ - PWA estático 100% local, sem servidor, sem login e sem coleta de dados. Vulnerabilidade aqui inclui também **orientação errada que tranquilize uma vítima** (veredito "sem sinais" para proposta de golpe, roteiro ou sinal incorreto): trate como falha de segurança e reporte do mesmo jeito.
+Este repositório é o site publicado em https://manoelvictord.github.io/hidratacao-que-chama/ - PWA estático 100% local, sem servidor, sem login e sem coleta de dados. Vulnerabilidade aqui inclui também **orientação errada que tranquilize uma vítima** (veredito "sem sinais" para proposta de golpe, roteiro ou sinal incorreto): trate como falha de segurança e reporte do mesmo jeito.
 
 ## Como reportar
 

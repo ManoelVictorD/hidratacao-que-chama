@@ -2,7 +2,7 @@
 
 Automação local de checagem programada para idoso morando sozinho na onda de calor: confirmação simples, escalonamento para contatos em ordem quando não responde, registro do dia e roteiro de calor extremo, sem gravar conversa nem enviar dado de saúde para nuvem. Caso fonte: aviso do INMET de onda de calor grande perigo para 2.237 municípios de 23 a 28/12/2026.
 
-**Usar agora:** https://manoelvictord.github.io/hidratação-que-chama/
+**Usar agora:** https://manoelvictord.github.io/hidratacao-que-chama/
 
 ## A dor
 
