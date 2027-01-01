@@ -8,7 +8,7 @@ import { lerParametros } from './lib/validators.js';
 import { apagarCaso, exportarCasos, importarCasos, lerCasos, salvarCaso } from './lib/store.js';
 import { montarRelatorio } from './lib/relatorio.js';
 import { atualizarSelo, pedirPersistencia, registrarSyncPeriodico } from './lib/pwa.js';
-import { montarErros, montarResultado, montarSalvos } from './ui.js';
+import { montarCarregando, montarErros, montarResultado, montarSalvos } from './ui.js';
 import { montarExtra } from './extra-ui.js';
 
 const doc = document;
@@ -62,6 +62,7 @@ function renderizarSalvos() {
 }
 
 function mostrar(entrada) {
+  resultadoEl.replaceChildren(montarCarregando(doc));
   const hoje = new Date().toISOString().slice(0, 10);
   const resultado = avaliar(entrada, hoje);
   if (!resultado.ok) {

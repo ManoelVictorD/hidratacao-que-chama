@@ -125,3 +125,11 @@ export function montarErros(doc, erros) {
   caixa.append(lista);
   return caixa;
 }
+
+export function montarCarregando(doc) {
+  const caixa = el(doc, 'div', 'carregando');
+  caixa.setAttribute('role', 'status');
+  caixa.setAttribute('aria-busy', 'true');
+  caixa.append(el(doc, 'p', 'carregando-texto', 'Carregando a conferencia do dia, sem sair deste aparelho...'));
+  return caixa;
+}
